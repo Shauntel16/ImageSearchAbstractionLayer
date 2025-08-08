@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Search Abstraction Layer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image Search</h1>
+    <input type="text" id="searchInput" placeholder="Enter search term (e.g., lolcats funny)">
+    <button onclick="searchImages()">Search</button>
+    <button onclick="showRecent()">Recent Searches</button>
+    <div id="results"></div>
+    <div id="pagination">
+      <button id="prevPage" onclick="changePage(-1)" disabled>Previous</button>
+      <span id="pageInfo"></span>
+      <button id="nextPage" onclick="changePage(1)">Next</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
